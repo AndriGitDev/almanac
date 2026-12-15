@@ -32,7 +32,7 @@ With Claude Code hooks and the Pi extension, much of this happens automatically.
 
 ## Get started
 
-The standard installer supports **Linux and macOS**. You need **Python 3.10+**, **Git**, and **Bash**. For the hook-based setup, install and authenticate Claude Code first; background note extraction uses Claude by default.
+The standard installer supports **Linux and macOS**. You need **Python 3.11+**, **Git**, and **Bash**. For the hook-based setup, install and authenticate Claude Code first; background note extraction uses Claude by default.
 
 From your usual projects directory:
 

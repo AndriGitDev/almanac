@@ -43,13 +43,16 @@ jobs:
         run: python -m compileall -q almanac hooks scripts
 
   gate-tests:
-    name: Gate test suites
+    name: Gate test suites (Python ${{ matrix.python }})
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.12"]
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v6
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python }}
       - uses: actions/setup-node@v6
         with:
           node-version: 22.23.4

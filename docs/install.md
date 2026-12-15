@@ -101,7 +101,7 @@ cd almanac && git pull && ./install.sh
 
 ## Requirements
 
-- Python 3.10+
+- Python 3.11+
 - Git
 - [Claude Code](https://docs.anthropic.com/en/docs/claude-code) (for hook-based setup)
 - [QMD](https://github.com/tobi/qmd) (optional, semantic search)

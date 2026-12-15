@@ -52,20 +52,20 @@ def test_release_smoke_default_safe_subset_passes():
 
 
 def test_release_smoke_reports_python_runtime_below_declared_requirement(tmp_path):
-    (tmp_path / "pyproject.toml").write_text('[project]\nrequires-python = ">=3.10"\n')
+    (tmp_path / "pyproject.toml").write_text('[project]\nrequires-python = ">=3.11"\n')
 
-    result = release_smoke.check_python_runtime_requirement(tmp_path, version_info=(3, 9, 6))
+    result = release_smoke.check_python_runtime_requirement(tmp_path, version_info=(3, 10, 0))
 
     assert result.status == "FAIL"
-    assert "requires Python >=3.10" in result.detail
-    assert "running Python 3.9.6" in result.detail
+    assert "requires Python >=3.11" in result.detail
+    assert "running Python 3.10.0" in result.detail
     assert "Rebuild .venv" in result.detail
 
 
 def test_release_smoke_accepts_python_runtime_matching_declared_requirement(tmp_path):
-    (tmp_path / "pyproject.toml").write_text('[project]\nrequires-python = ">=3.10"\n')
+    (tmp_path / "pyproject.toml").write_text('[project]\nrequires-python = ">=3.11"\n')
 
-    result = release_smoke.check_python_runtime_requirement(tmp_path, version_info=(3, 10, 0))
+    result = release_smoke.check_python_runtime_requirement(tmp_path, version_info=(3, 11, 0))
 
     assert result.status == "PASS"
     assert "satisfies" in result.detail
