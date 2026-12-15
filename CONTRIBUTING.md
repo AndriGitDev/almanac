@@ -1,6 +1,6 @@
 # Contributing to Almanac
 
-Almanac requires Python 3.10 or newer. Node.js 20 or newer is needed for the Pi
+Almanac requires Python 3.11 or newer. Node.js 20 or newer is needed for the Pi
 extension tests; Git and Bash are needed for installer and hook tests.
 
 ## Set up a checkout
